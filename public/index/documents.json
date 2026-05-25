@@ -169,7 +169,7 @@
       "dedupe_key": "15d852d950abacea0a48",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -185,7 +185,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:16.717336Z"
+      "evaluated_at": "2026-05-25T19:29:54.639867Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -547,7 +547,7 @@
       "dedupe_key": "0713cfede6c4f3d7709f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -563,7 +563,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:19:36.848436Z"
+      "evaluated_at": "2026-05-25T19:21:14.259638Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -919,7 +919,7 @@
       "dedupe_key": "7ea7296555c5d2886f4d",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -935,7 +935,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:19:37.925001Z"
+      "evaluated_at": "2026-05-25T19:21:15.527113Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -1305,7 +1305,7 @@
       "dedupe_key": "12641df096f11c86c297",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -1324,7 +1324,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:40:28.219344Z"
+      "evaluated_at": "2026-05-25T19:30:37.856532Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -1789,7 +1789,7 @@
       "dedupe_key": "e9d5ddaca102ce5a0d87",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -1805,7 +1805,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:41.951071Z"
+      "evaluated_at": "2026-05-25T19:19:35.639143Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -2260,7 +2260,7 @@
       "dedupe_key": "f97a04abb4863a42c958",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -2278,7 +2278,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:43.548986Z"
+      "evaluated_at": "2026-05-25T19:24:07.183459Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -2794,7 +2794,7 @@
       "dedupe_key": "3daf6fd688999a8dd81f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -2810,7 +2810,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:27:54.552992Z"
+      "evaluated_at": "2026-05-25T19:24:29.227083Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -3229,7 +3229,7 @@
       "dedupe_key": "40524a7642ce9a9d8345",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -3245,7 +3245,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:15:37.428557Z"
+      "evaluated_at": "2026-05-25T19:18:57.382556Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -3878,7 +3878,7 @@
       "dedupe_key": "28d32fe0e3ec60da3099",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -3896,7 +3896,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:44.584619Z"
+      "evaluated_at": "2026-05-25T19:24:08.450430Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -4322,7 +4322,7 @@
       "dedupe_key": "d34b63d053c060d29c66",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -4338,7 +4338,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:28:03.030300Z"
+      "evaluated_at": "2026-05-25T19:24:39.474229Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -4695,7 +4695,7 @@
       "dedupe_key": "a3397d969675a8d86bf3",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -4711,7 +4711,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:33:56.614864Z"
+      "evaluated_at": "2026-05-25T19:28:30.213129Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -5070,7 +5070,7 @@
       "dedupe_key": "3cc3de4ee71abd497f52",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -5086,7 +5086,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:23.515923Z"
+      "evaluated_at": "2026-05-25T19:22:11.837261Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -5436,7 +5436,7 @@
       "dedupe_key": "ee16689f9d3bcd1d3445",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -5458,7 +5458,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:15:39.606341Z"
+      "evaluated_at": "2026-05-25T19:19:00.022173Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -5849,7 +5849,7 @@
       "dedupe_key": "5820e728d564ca6a7aef",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -5865,7 +5865,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:15:38.522999Z"
+      "evaluated_at": "2026-05-25T19:18:58.694675Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -6223,7 +6223,7 @@
       "dedupe_key": "b4993800dbb547f9b537",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -6241,7 +6241,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:24:32.106330Z"
+      "evaluated_at": "2026-05-25T19:22:53.977060Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -6619,7 +6619,7 @@
       "dedupe_key": "4dc568982129de8107ed",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -6635,7 +6635,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:18.817640Z"
+      "evaluated_at": "2026-05-25T19:29:57.211062Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -7007,7 +7007,7 @@
       "dedupe_key": "bfc54dfc9d8913250979",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -7023,7 +7023,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:27:57.758427Z"
+      "evaluated_at": "2026-05-25T19:24:33.085219Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -7387,7 +7387,7 @@
       "dedupe_key": "9a253976a25f3336e8ff",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -7403,7 +7403,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:27:58.806776Z"
+      "evaluated_at": "2026-05-25T19:24:34.377389Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -7765,7 +7765,7 @@
       "dedupe_key": "70d329a809a90d91465d",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -7781,7 +7781,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:06.416532Z"
+      "evaluated_at": "2026-05-25T19:20:26.420404Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -8133,7 +8133,7 @@
       "dedupe_key": "75509efbac946a3c4330",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -8149,7 +8149,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:23.516172Z"
+      "evaluated_at": "2026-05-25T19:22:11.837530Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -8538,7 +8538,7 @@
       "dedupe_key": "08d871450d8495bef33a",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -8554,7 +8554,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:42.977323Z"
+      "evaluated_at": "2026-05-25T19:19:36.910126Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -8967,7 +8967,7 @@
       "dedupe_key": "2df2e90c42025818a65b",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -8986,7 +8986,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:37:12.436488Z"
+      "evaluated_at": "2026-05-25T19:30:08.000034Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -9466,7 +9466,7 @@
       "dedupe_key": "1185173747c49562623e",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -9482,7 +9482,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:24:31.062028Z"
+      "evaluated_at": "2026-05-25T19:22:52.704544Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -9847,7 +9847,7 @@
       "dedupe_key": "00107c14326fb3082e6d",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -9863,7 +9863,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:45.640900Z"
+      "evaluated_at": "2026-05-25T19:24:09.739719Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -10413,7 +10413,7 @@
       "dedupe_key": "7cae101c0124f5602987",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -10429,7 +10429,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:46.683030Z"
+      "evaluated_at": "2026-05-25T19:24:11.039158Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -10513,7 +10513,7 @@
           "published_at": "2026-05-11",
           "deadline": "2026-05-28T23:59:00+08:00",
           "lifecycle": "active",
-          "urgency_days": 3
+          "urgency_days": 2
         },
         "materials": [],
         "location": {
@@ -10949,7 +10949,7 @@
       "dedupe_key": "0ed915e548207c0da14c",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -10965,7 +10965,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:24:33.160684Z"
+      "evaluated_at": "2026-05-25T19:22:55.265719Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -11462,7 +11462,7 @@
       "dedupe_key": "a142e962b081c7c87c41",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -11480,7 +11480,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:42.879338Z"
+      "evaluated_at": "2026-05-25T19:22:00.208382Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -11903,7 +11903,7 @@
       "dedupe_key": "a79575f543fea332fd4c",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -11924,7 +11924,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:16:55.565553Z"
+      "evaluated_at": "2026-05-25T19:19:52.234952Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -12274,7 +12274,7 @@
       "dedupe_key": "984ef7396c116cd63c7d",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -12290,7 +12290,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:24:34.204794Z"
+      "evaluated_at": "2026-05-25T19:22:56.534539Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -12660,7 +12660,7 @@
       "dedupe_key": "4a8780f1c4bffd6b99e9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -12676,7 +12676,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:07.473190Z"
+      "evaluated_at": "2026-05-25T19:20:27.728329Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -13023,7 +13023,7 @@
       "dedupe_key": "f398d45f6644bc29c8a5",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -13039,7 +13039,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:31:41.947463Z"
+      "evaluated_at": "2026-05-25T19:27:08.706848Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -13402,7 +13402,7 @@
       "dedupe_key": "a4a3e1e79f7825735580",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -13418,7 +13418,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:19:38.980341Z"
+      "evaluated_at": "2026-05-25T19:21:16.794827Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -13771,7 +13771,7 @@
       "dedupe_key": "0489c668a430cbf9e371",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -13787,7 +13787,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:33:58.093206Z"
+      "evaluated_at": "2026-05-25T19:28:31.474028Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -14354,7 +14354,7 @@
       "dedupe_key": "33d495741bc83af4d5bc",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -14370,7 +14370,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:15:33.119592Z"
+      "evaluated_at": "2026-05-25T19:18:52.139441Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -14926,7 +14926,7 @@
       "dedupe_key": "b182b1e5a6a3b41f6fb9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -14942,7 +14942,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:24.760201Z"
+      "evaluated_at": "2026-05-25T19:22:12.757877Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -15344,7 +15344,7 @@
       "dedupe_key": "d4a38c3de5ed1ce6d059",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -15360,7 +15360,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:36.741840Z"
+      "evaluated_at": "2026-05-25T19:22:32.826365Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -15812,7 +15812,7 @@
       "dedupe_key": "bc77e91a5f9b256745fc",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -15830,7 +15830,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:25:32.758636Z"
+      "evaluated_at": "2026-05-25T19:23:33.585682Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -16263,7 +16263,7 @@
       "dedupe_key": "aa008e5a321c2b75b6e1",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -16279,7 +16279,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:19:40.036934Z"
+      "evaluated_at": "2026-05-25T19:21:18.043147Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -16790,7 +16790,7 @@
       "dedupe_key": "b8d1ae146238902ef0bc",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -16810,7 +16810,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:29:16.931923Z"
+      "evaluated_at": "2026-05-25T19:25:15.301599Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -17176,7 +17176,7 @@
       "dedupe_key": "439bf9ae16594a6caaa9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -17192,7 +17192,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:33:59.161890Z"
+      "evaluated_at": "2026-05-25T19:28:33.082442Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -17551,7 +17551,7 @@
       "dedupe_key": "c3965d98c51a62925ec6",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -17567,7 +17567,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:23.516416Z"
+      "evaluated_at": "2026-05-25T19:22:11.837765Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -17954,7 +17954,7 @@
       "dedupe_key": "600a8400b9b025f79587",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -17970,7 +17970,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:44.032849Z"
+      "evaluated_at": "2026-05-25T19:19:38.178557Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -18991,7 +18991,7 @@
       "dedupe_key": "523747380bc5843da9d9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -19007,7 +19007,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:23.516641Z"
+      "evaluated_at": "2026-05-25T19:22:11.838021Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -19394,7 +19394,7 @@
       "dedupe_key": "b9904483682ed65b7ff1",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -19410,7 +19410,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:24.760442Z"
+      "evaluated_at": "2026-05-25T19:22:12.758141Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -19811,7 +19811,7 @@
       "dedupe_key": "457d9f0b22d457491dfc",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -19827,7 +19827,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:23.516881Z"
+      "evaluated_at": "2026-05-25T19:22:11.838252Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -20216,7 +20216,7 @@
       "dedupe_key": "379666050967b7ad125f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -20234,7 +20234,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:34:00.199430Z"
+      "evaluated_at": "2026-05-25T19:28:34.372841Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -20648,7 +20648,7 @@
       "dedupe_key": "d83807603196d0ee191d",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -20666,7 +20666,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:47.740559Z"
+      "evaluated_at": "2026-05-25T19:24:12.277002Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -21100,7 +21100,7 @@
       "dedupe_key": "4a6b76a027bf3d9e8623",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -21116,7 +21116,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:30.397575Z"
+      "evaluated_at": "2026-05-25T19:22:25.271340Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -21495,7 +21495,7 @@
       "dedupe_key": "0a72dceff7ab0f163bf4",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -21511,7 +21511,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:23.517332Z"
+      "evaluated_at": "2026-05-25T19:22:11.838706Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -21899,7 +21899,7 @@
       "dedupe_key": "61d0a70f8b33079789d3",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -21915,7 +21915,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:23.517110Z"
+      "evaluated_at": "2026-05-25T19:22:11.838479Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -22304,7 +22304,7 @@
       "dedupe_key": "24cdcbf2ac561b9e0ed7",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -22320,7 +22320,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:45.067020Z"
+      "evaluated_at": "2026-05-25T19:19:39.510101Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -22676,7 +22676,7 @@
       "dedupe_key": "1cf7a6cd4aae75016bb0",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -22692,7 +22692,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:46.151026Z"
+      "evaluated_at": "2026-05-25T19:19:40.833153Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -23042,7 +23042,7 @@
       "dedupe_key": "8ab3e4a6c0faa8ae2f7b",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -23058,7 +23058,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:23.517543Z"
+      "evaluated_at": "2026-05-25T19:22:11.838924Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -23457,7 +23457,7 @@
       "dedupe_key": "cb03273b36fe9db1bed9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -23473,7 +23473,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:24.760897Z"
+      "evaluated_at": "2026-05-25T19:22:12.758606Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -23890,7 +23890,7 @@
       "dedupe_key": "3cc9cace986d534cfb53",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -23906,7 +23906,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:24.760662Z"
+      "evaluated_at": "2026-05-25T19:22:12.758393Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -24306,7 +24306,7 @@
       "dedupe_key": "4360ff7b7a4759f66304",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -24322,7 +24322,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:24.761114Z"
+      "evaluated_at": "2026-05-25T19:22:12.758821Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -24724,7 +24724,7 @@
       "dedupe_key": "33d6e3e2238a29a54e32",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -24740,7 +24740,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:23.518008Z"
+      "evaluated_at": "2026-05-25T19:22:11.839402Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -25128,7 +25128,7 @@
       "dedupe_key": "ce3921fa8509ee8962db",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -25144,7 +25144,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:23.517761Z"
+      "evaluated_at": "2026-05-25T19:22:11.839168Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -25531,7 +25531,7 @@
       "dedupe_key": "f7e8b60a0710d6ed4f88",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -25547,7 +25547,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:24.761316Z"
+      "evaluated_at": "2026-05-25T19:22:12.759060Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -25946,7 +25946,7 @@
       "dedupe_key": "4c0ce7b25f45d91211cf",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -25962,7 +25962,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:24.761526Z"
+      "evaluated_at": "2026-05-25T19:22:12.759284Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -26426,7 +26426,7 @@
       "dedupe_key": "0b7337ea1d4c49ee8a17",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -26444,7 +26444,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:24:37.380689Z"
+      "evaluated_at": "2026-05-25T19:23:00.348728Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -26926,7 +26926,7 @@
       "dedupe_key": "61f11f927ad03c666ce8",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -26942,7 +26942,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:52.938007Z"
+      "evaluated_at": "2026-05-25T19:20:53.277204Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -27320,7 +27320,7 @@
       "dedupe_key": "12f7aa26494ad1f0da85",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -27336,7 +27336,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:48.841539Z"
+      "evaluated_at": "2026-05-25T19:24:13.548118Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -27702,7 +27702,7 @@
       "dedupe_key": "395609f7283b0ef15387",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -27718,7 +27718,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:49.897964Z"
+      "evaluated_at": "2026-05-25T19:24:14.841575Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -28136,7 +28136,7 @@
       "dedupe_key": "cc41be1a0f8d30bbd9e2",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -28152,7 +28152,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:22:24.761726Z"
+      "evaluated_at": "2026-05-25T19:22:12.759501Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -28396,7 +28396,7 @@
     "category": "公告",
     "domain": "news",
     "intent": "read",
-    "lifecycle": "active",
+    "lifecycle": "unknown",
     "evidence": [
       "港澳台学生赴梅园新村纪念馆开展国情教育实践活动"
     ],
@@ -28544,7 +28544,7 @@
       "dedupe_key": "1e4fc60c4fb2bbbcbb86",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -28560,7 +28560,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:29:13.847137Z"
+      "evaluated_at": "2026-05-25T19:25:11.441652Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -28912,7 +28912,7 @@
       "dedupe_key": "267d3dc669a9f1c6a2ff",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -28928,7 +28928,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:50.988613Z"
+      "evaluated_at": "2026-05-25T19:24:16.112704Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -29288,7 +29288,7 @@
       "dedupe_key": "da26a276ff743f6dbbe2",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -29304,7 +29304,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:52.033714Z"
+      "evaluated_at": "2026-05-25T19:24:17.397354Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -29668,7 +29668,7 @@
       "dedupe_key": "a6bbf5ad56f9c4c657f0",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -29684,7 +29684,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:25:35.930648Z"
+      "evaluated_at": "2026-05-25T19:23:37.421739Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -30149,7 +30149,7 @@
       "dedupe_key": "587c62cc2b58d07ed28f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -30165,7 +30165,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:32:37.124394Z"
+      "evaluated_at": "2026-05-25T19:28:00.297712Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -30526,7 +30526,7 @@
       "dedupe_key": "00b358823eb852d3c75b",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -30542,7 +30542,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:47.185762Z"
+      "evaluated_at": "2026-05-25T19:19:42.106433Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -30919,7 +30919,7 @@
       "dedupe_key": "25d234a9254072e8236f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -30937,7 +30937,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:25:33.791073Z"
+      "evaluated_at": "2026-05-25T19:23:34.867480Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -31306,7 +31306,7 @@
       "dedupe_key": "cf4f6eac5663de62b331",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -31322,7 +31322,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:53.991598Z"
+      "evaluated_at": "2026-05-25T19:20:54.512127Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -31618,7 +31618,7 @@
       "dedupe_key": "f4ac6224a346a908838b",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -31638,7 +31638,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:36:20.973179Z"
+      "evaluated_at": "2026-05-25T19:29:59.771550Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -32092,7 +32092,7 @@
       "dedupe_key": "40c404d77dc666604255",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -32108,7 +32108,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:15:34.199486Z"
+      "evaluated_at": "2026-05-25T19:18:53.508610Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -32627,7 +32627,7 @@
       "dedupe_key": "7b8f7541976742637cad",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -32643,7 +32643,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:48.243461Z"
+      "evaluated_at": "2026-05-25T19:19:43.363518Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -33131,7 +33131,7 @@
       "dedupe_key": "6cde4fe6cc48909912d9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -33149,7 +33149,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:24:39.544572Z"
+      "evaluated_at": "2026-05-25T19:23:02.927036Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -33764,7 +33764,7 @@
       "dedupe_key": "2a6d17cbe2984e80d2fb",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -33780,7 +33780,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:15:35.264567Z"
+      "evaluated_at": "2026-05-25T19:18:54.798979Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -34319,7 +34319,7 @@
       "dedupe_key": "2681f046da4a6be51656",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -34337,7 +34337,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:15:36.345210Z"
+      "evaluated_at": "2026-05-25T19:18:56.089227Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -34461,8 +34461,8 @@
         "course"
       ],
       "route_intents": [
-        "read",
-        "register"
+        "register",
+        "read"
       ],
       "eligible_query_types": [
         "task_search",
@@ -34803,7 +34803,7 @@
       "dedupe_key": "06dfad930e2bf00daf62",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -34819,7 +34819,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:49.282328Z"
+      "evaluated_at": "2026-05-25T19:19:44.642775Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -35207,7 +35207,7 @@
       "dedupe_key": "705751329f2ccb62a811",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -35223,7 +35223,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:17.768313Z"
+      "evaluated_at": "2026-05-25T19:29:55.915995Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -35667,7 +35667,7 @@
       "dedupe_key": "dded32db60bf1156dd76",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -35685,7 +35685,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:25:34.863196Z"
+      "evaluated_at": "2026-05-25T19:23:36.156786Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -36067,7 +36067,7 @@
       "dedupe_key": "641eddc50784466be495",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -36086,7 +36086,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:37:40.083233Z"
+      "evaluated_at": "2026-05-25T19:30:10.883522Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -36464,7 +36464,7 @@
       "dedupe_key": "e83c9359c9f0e2afc30b",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -36483,7 +36483,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:37:51.843553Z"
+      "evaluated_at": "2026-05-25T19:30:12.553075Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -36844,7 +36844,7 @@
       "dedupe_key": "70e7fbce51dab043bbef",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -36860,7 +36860,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:53.098791Z"
+      "evaluated_at": "2026-05-25T19:24:18.696997Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -37230,7 +37230,7 @@
       "dedupe_key": "a823fc67aded2ca77ac6",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -37248,7 +37248,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:35:19.490691Z"
+      "evaluated_at": "2026-05-25T19:29:23.830059Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -37642,7 +37642,7 @@
       "dedupe_key": "8f10f5827f9df4194065",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -37658,7 +37658,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:24:38.475509Z"
+      "evaluated_at": "2026-05-25T19:23:01.629834Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -37949,7 +37949,7 @@
       "dedupe_key": "020ba4d3881db8b37127",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -37969,7 +37969,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:25:44.421586Z"
+      "evaluated_at": "2026-05-25T19:23:47.649494Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -38213,7 +38213,7 @@
       "dedupe_key": "3abd1f1131ac16698d01",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -38231,7 +38231,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:24:40.900477Z"
+      "evaluated_at": "2026-05-25T19:23:04.566950Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -38566,7 +38566,7 @@
       "dedupe_key": "f0367b44ccd5d58ab1a4",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -38582,7 +38582,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:25:41.251462Z"
+      "evaluated_at": "2026-05-25T19:23:43.818868Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -39052,7 +39052,7 @@
       "dedupe_key": "bd7b896dc122c40c93fe",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -39068,7 +39068,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:50.309971Z"
+      "evaluated_at": "2026-05-25T19:19:45.898382Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -39429,7 +39429,7 @@
       "dedupe_key": "3ab6f6125bf1268b4b6b",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -39445,7 +39445,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:28:08.346126Z"
+      "evaluated_at": "2026-05-25T19:24:45.882615Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -39831,7 +39831,7 @@
       "dedupe_key": "7953752247d6b424722b",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -39850,7 +39850,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:39:47.248039Z"
+      "evaluated_at": "2026-05-25T19:30:34.246997Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -40359,7 +40359,7 @@
       "dedupe_key": "d476556598d9c6ed8945",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -40378,7 +40378,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:37:17.285061Z"
+      "evaluated_at": "2026-05-25T19:30:08.530982Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -40842,7 +40842,7 @@
       "dedupe_key": "a6de5af65d92c1c99bd4",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -40858,7 +40858,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:28:05.172517Z"
+      "evaluated_at": "2026-05-25T19:24:42.070368Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -41233,7 +41233,7 @@
       "dedupe_key": "849d0a712cc168bf25ff",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -41249,7 +41249,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:43.047575Z"
+      "evaluated_at": "2026-05-25T19:22:40.402733Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -41639,7 +41639,7 @@
       "dedupe_key": "c92f9c39c6e269519fca",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -41655,7 +41655,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:54.143687Z"
+      "evaluated_at": "2026-05-25T19:24:19.941764Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -42019,7 +42019,7 @@
       "dedupe_key": "977f74440c5e81fcfbc3",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -42035,7 +42035,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:51.362656Z"
+      "evaluated_at": "2026-05-25T19:19:47.140378Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -42411,7 +42411,7 @@
       "dedupe_key": "4358981f09917bd3e539",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -42427,7 +42427,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:55.197096Z"
+      "evaluated_at": "2026-05-25T19:24:21.207673Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -42863,7 +42863,7 @@
       "dedupe_key": "144a65575e5384bdb187",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -42879,7 +42879,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:34:27.453452Z"
+      "evaluated_at": "2026-05-25T19:28:41.374672Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -43401,7 +43401,7 @@
       "dedupe_key": "43e6cd248a65fcb09729",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -43417,7 +43417,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:34:26.352931Z"
+      "evaluated_at": "2026-05-25T19:28:40.062665Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -43939,7 +43939,7 @@
       "dedupe_key": "3299d0ebd71dd8eb198e",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -43955,7 +43955,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:34:25.302947Z"
+      "evaluated_at": "2026-05-25T19:28:38.803793Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -44416,7 +44416,7 @@
       "dedupe_key": "f806a541f7483229187e",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -44432,7 +44432,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:19:41.109540Z"
+      "evaluated_at": "2026-05-25T19:21:19.320305Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -44778,7 +44778,7 @@
       "dedupe_key": "c3d8af54670d1137bac7",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -44794,7 +44794,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:56.232937Z"
+      "evaluated_at": "2026-05-25T19:24:22.475554Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -45158,7 +45158,7 @@
       "dedupe_key": "721609a4b5823f649cf2",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -45174,7 +45174,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:52.394374Z"
+      "evaluated_at": "2026-05-25T19:19:48.422634Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -45524,7 +45524,7 @@
       "dedupe_key": "ab8d7355fb166c3141c5",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -45542,7 +45542,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:32:24.939127Z"
+      "evaluated_at": "2026-05-25T19:27:45.637332Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -45931,7 +45931,7 @@
       "dedupe_key": "66924d427a8b24ab6947",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -45947,7 +45947,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:19:42.155405Z"
+      "evaluated_at": "2026-05-25T19:21:20.613929Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -46302,7 +46302,7 @@
       "dedupe_key": "cf4b93f1e2c987c8c1b9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -46320,7 +46320,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:35:22.717929Z"
+      "evaluated_at": "2026-05-25T19:29:27.692394Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -46712,7 +46712,7 @@
       "dedupe_key": "379756aa4b708b403f80",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -46728,7 +46728,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:11.397595Z"
+      "evaluated_at": "2026-05-25T19:29:48.246574Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -47091,7 +47091,7 @@
       "dedupe_key": "325e9e6f28d22b7a31f9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -47107,7 +47107,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:53.477697Z"
+      "evaluated_at": "2026-05-25T19:19:49.713511Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -47453,7 +47453,7 @@
       "dedupe_key": "3f01b2d67a97997eccac",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -47469,7 +47469,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:19:43.199574Z"
+      "evaluated_at": "2026-05-25T19:21:21.920737Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -47818,7 +47818,7 @@
       "dedupe_key": "69f7e32800c67df5ab82",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -47834,7 +47834,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:31:24.986890Z"
+      "evaluated_at": "2026-05-25T19:26:56.845243Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -48231,7 +48231,7 @@
       "dedupe_key": "1a4ac0bb82c44fd98877",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -48247,7 +48247,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:16:54.508103Z"
+      "evaluated_at": "2026-05-25T19:19:50.967511Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -48606,7 +48606,7 @@
       "dedupe_key": "506eb9a6da562cc70c35",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -48622,7 +48622,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:42.011511Z"
+      "evaluated_at": "2026-05-25T19:22:39.118916Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -48989,7 +48989,7 @@
       "dedupe_key": "59e6c00de421ffa96784",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -49005,7 +49005,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:19:44.278500Z"
+      "evaluated_at": "2026-05-25T19:21:23.221201Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -49364,7 +49364,7 @@
       "dedupe_key": "72bfd189e4e251471a63",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -49380,7 +49380,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:26:57.302907Z"
+      "evaluated_at": "2026-05-25T19:24:23.739267Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -49779,7 +49779,7 @@
       "dedupe_key": "2d69f0bda0d6e23a0c0f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -49795,7 +49795,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:13.521244Z"
+      "evaluated_at": "2026-05-25T19:29:50.800661Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -50169,7 +50169,7 @@
       "dedupe_key": "872a2c05cb1445ae0b8c",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -50187,7 +50187,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:28:01.982366Z"
+      "evaluated_at": "2026-05-25T19:24:38.188410Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -50686,7 +50686,7 @@
       "dedupe_key": "2bdeeb5d380b05eb688f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -50704,7 +50704,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:48.102280Z"
+      "evaluated_at": "2026-05-25T19:22:06.519409Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -51202,7 +51202,7 @@
       "dedupe_key": "5d4411e610cb1d94f33e",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -51220,7 +51220,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:35:23.799410Z"
+      "evaluated_at": "2026-05-25T19:29:28.971448Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -51583,7 +51583,7 @@
       "dedupe_key": "01a43f83d52d507a3d7e",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -51601,7 +51601,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:35:24.885009Z"
+      "evaluated_at": "2026-05-25T19:29:30.275638Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -51991,7 +51991,7 @@
       "dedupe_key": "7ee5586d4cd9d5db7794",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -52007,7 +52007,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:19:48.038139Z"
+      "evaluated_at": "2026-05-25T19:21:27.912739Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -52591,7 +52591,7 @@
       "dedupe_key": "11f3834f2de0fb058e24",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -52607,7 +52607,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:14.574324Z"
+      "evaluated_at": "2026-05-25T19:29:52.109455Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -52995,7 +52995,7 @@
       "dedupe_key": "c0da44becda161c8bbf3",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -53011,7 +53011,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:30:22.925502Z"
+      "evaluated_at": "2026-05-25T19:25:44.021467Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -53368,7 +53368,7 @@
       "dedupe_key": "a137c6ad5506c4cd83f9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -53384,7 +53384,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:30:23.973643Z"
+      "evaluated_at": "2026-05-25T19:25:45.307995Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -53674,7 +53674,7 @@
       "dedupe_key": "0e88efbf3c21c9ab4fac",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -53694,7 +53694,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:30:25.048635Z"
+      "evaluated_at": "2026-05-25T19:25:46.585518Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -54037,7 +54037,7 @@
       "dedupe_key": "a7f7e8b2da93fa65d7d4",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -54053,7 +54053,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:51.893091Z"
+      "evaluated_at": "2026-05-25T19:20:52.015424Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -54429,7 +54429,7 @@
       "dedupe_key": "8ca6fc30b570fece5318",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -54448,7 +54448,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:39:08.383868Z"
+      "evaluated_at": "2026-05-25T19:30:20.913306Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -54954,7 +54954,7 @@
       "dedupe_key": "036360c6dade4ef73d3c",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -54973,7 +54973,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:39:08.136035Z"
+      "evaluated_at": "2026-05-25T19:30:20.806831Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -55374,7 +55374,7 @@
       "dedupe_key": "5531f228aff3bbcbab60",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -55394,7 +55394,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:25:43.356151Z"
+      "evaluated_at": "2026-05-25T19:23:46.374231Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -55719,7 +55719,7 @@
       "dedupe_key": "342143ebfe6a4c19b2f2",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -55735,7 +55735,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:49.780342Z"
+      "evaluated_at": "2026-05-25T19:20:49.474728Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -56246,7 +56246,7 @@
       "dedupe_key": "841321a5506bb17782e1",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -56262,7 +56262,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:38.700519Z"
+      "evaluated_at": "2026-05-25T19:21:55.118276Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -56910,7 +56910,7 @@
       "dedupe_key": "334d64b8c81e7fb17420",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -56926,7 +56926,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:49.146928Z"
+      "evaluated_at": "2026-05-25T19:22:07.827378Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -57439,7 +57439,7 @@
       "dedupe_key": "2633e23d6733fa0a62f8",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -57458,7 +57458,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:40:18.012392Z"
+      "evaluated_at": "2026-05-25T19:30:36.906353Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -57950,7 +57950,7 @@
       "dedupe_key": "7e68fb288a6ffe965d63",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -57969,7 +57969,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:38:28.277407Z"
+      "evaluated_at": "2026-05-25T19:30:17.028179Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -58433,7 +58433,7 @@
       "dedupe_key": "7184ddb389eac7024661",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -58452,7 +58452,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:38:56.361034Z"
+      "evaluated_at": "2026-05-25T19:30:19.803600Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -58917,7 +58917,7 @@
       "dedupe_key": "625de4dadedc9d3b9dc4",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -58936,7 +58936,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:39:52.543795Z"
+      "evaluated_at": "2026-05-25T19:30:34.756060Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -59321,7 +59321,7 @@
       "dedupe_key": "043d85f65a84f5cfd196",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -59340,7 +59340,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:40:02.297624Z"
+      "evaluated_at": "2026-05-25T19:30:35.257831Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -59824,7 +59824,7 @@
       "dedupe_key": "e64557ab0e474ec6a6d3",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -59843,7 +59843,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:37:23.960342Z"
+      "evaluated_at": "2026-05-25T19:30:09.289079Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -60213,7 +60213,7 @@
       "dedupe_key": "82ffb4fa7ddcee8e0d95",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -60232,7 +60232,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:37:24.221611Z"
+      "evaluated_at": "2026-05-25T19:30:09.430832Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -60602,7 +60602,7 @@
       "dedupe_key": "0877fe76575d21ed382f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -60621,7 +60621,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:37:24.462093Z"
+      "evaluated_at": "2026-05-25T19:30:09.539407Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -60990,7 +60990,7 @@
       "dedupe_key": "04663fa8e39f5e4bc1ac",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -61009,7 +61009,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:37:23.664584Z"
+      "evaluated_at": "2026-05-25T19:30:09.178905Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -61379,7 +61379,7 @@
       "dedupe_key": "9d100f1ba5a0278d30e7",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -61398,7 +61398,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:37:23.263495Z"
+      "evaluated_at": "2026-05-25T19:30:09.047845Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -61772,7 +61772,7 @@
       "dedupe_key": "5180bfa1d01ba4f733af",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -61791,7 +61791,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:40:23.022563Z"
+      "evaluated_at": "2026-05-25T19:30:37.387631Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -62281,7 +62281,7 @@
       "dedupe_key": "4a65aec34637e4f3dddb",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -62300,7 +62300,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:39:21.879340Z"
+      "evaluated_at": "2026-05-25T19:30:21.921201Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -62773,7 +62773,7 @@
       "dedupe_key": "b25ad94bbc9e397c35b4",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -62792,7 +62792,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:38:08.849007Z"
+      "evaluated_at": "2026-05-25T19:30:15.049788Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -63190,7 +63190,7 @@
       "dedupe_key": "0bb5e66667677dc0eb94",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -63209,7 +63209,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:40:33.856308Z"
+      "evaluated_at": "2026-05-25T19:30:38.337371Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -63529,7 +63529,7 @@
       "dedupe_key": "06e55e901874fb4be596",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -63551,7 +63551,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:38:02.272537Z"
+      "evaluated_at": "2026-05-25T19:30:13.611587Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -63881,7 +63881,7 @@
       "dedupe_key": "c5ef331463987dad70bb",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -63900,7 +63900,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:38:03.515920Z"
+      "evaluated_at": "2026-05-25T19:30:14.542020Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -64372,7 +64372,7 @@
       "dedupe_key": "6ad57da0efc3ef912ace",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -64391,7 +64391,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:38:44.975326Z"
+      "evaluated_at": "2026-05-25T19:30:18.711279Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -64780,7 +64780,7 @@
       "dedupe_key": "fac4fc23872ace51e080",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -64799,7 +64799,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:38:39.021602Z"
+      "evaluated_at": "2026-05-25T19:30:18.204687Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -65290,7 +65290,7 @@
       "dedupe_key": "6ad00d47ee31d02d43a9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -65309,7 +65309,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:38:50.858714Z"
+      "evaluated_at": "2026-05-25T19:30:19.231542Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -65777,7 +65777,7 @@
       "dedupe_key": "844f8774a13a2bb3f886",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -65796,7 +65796,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:40:12.601885Z"
+      "evaluated_at": "2026-05-25T19:30:36.436631Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -66272,7 +66272,7 @@
       "dedupe_key": "6eb6c07be4523b98c515",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -66291,7 +66291,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:37:45.723954Z"
+      "evaluated_at": "2026-05-25T19:30:11.536582Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -66760,7 +66760,7 @@
       "dedupe_key": "924c8f67e0747d646296",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -66779,7 +66779,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:39:16.402632Z"
+      "evaluated_at": "2026-05-25T19:30:21.403403Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -67270,7 +67270,7 @@
       "dedupe_key": "e2ef3a7dffdd9a117fc8",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -67289,7 +67289,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:37:57.340002Z"
+      "evaluated_at": "2026-05-25T19:30:13.112509Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -67670,7 +67670,7 @@
       "dedupe_key": "1b56a54f02a0661c7420",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -67689,7 +67689,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:39:02.088427Z"
+      "evaluated_at": "2026-05-25T19:30:20.290417Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -68193,7 +68193,7 @@
       "dedupe_key": "a1a4115989e993481ed6",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -68212,7 +68212,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:38:15.101003Z"
+      "evaluated_at": "2026-05-25T19:30:15.676465Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -68596,7 +68596,7 @@
       "dedupe_key": "b775200c4c6dc4ffad8c",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -68615,7 +68615,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:38:14.802355Z"
+      "evaluated_at": "2026-05-25T19:30:15.561379Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -68998,7 +68998,7 @@
       "dedupe_key": "8c8fbacfc90c1e099a6a",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -69017,7 +69017,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:38:15.365702Z"
+      "evaluated_at": "2026-05-25T19:30:15.806416Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -69394,7 +69394,7 @@
       "dedupe_key": "676a2cf298a4f6c3ee40",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -69413,7 +69413,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:39:42.443727Z"
+      "evaluated_at": "2026-05-25T19:30:33.784266Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -69867,7 +69867,7 @@
       "dedupe_key": "1ccca9b58623fee89427",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -69886,7 +69886,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:40:07.691524Z"
+      "evaluated_at": "2026-05-25T19:30:35.899553Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -70336,7 +70336,7 @@
       "dedupe_key": "81be729e1b1830c35441",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -70355,7 +70355,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:38:34.025067Z"
+      "evaluated_at": "2026-05-25T19:30:17.702778Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -70802,7 +70802,7 @@
       "dedupe_key": "5908a6df127eab405d1d",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -70818,7 +70818,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:30:34.659342Z"
+      "evaluated_at": "2026-05-25T19:25:58.180932Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -71208,7 +71208,7 @@
       "dedupe_key": "04108c0f803e0d7eee71",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -71224,7 +71224,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:30:29.354509Z"
+      "evaluated_at": "2026-05-25T19:25:51.722957Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -71614,7 +71614,7 @@
       "dedupe_key": "ec1704363a9063cb9e51",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -71630,7 +71630,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:30:21.882348Z"
+      "evaluated_at": "2026-05-25T19:25:42.707582Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -72020,7 +72020,7 @@
       "dedupe_key": "0e7ae8a84dfbeaf2e2c9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -72036,7 +72036,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:30:32.542641Z"
+      "evaluated_at": "2026-05-25T19:25:55.612565Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -72627,7 +72627,7 @@
       "dedupe_key": "0bf0adde1de360cb4d8d",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -72643,7 +72643,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:19:35.765777Z"
+      "evaluated_at": "2026-05-25T19:21:12.952618Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -73441,7 +73441,7 @@
       "dedupe_key": "ad406f4e20c650b2544b",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -73459,7 +73459,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:46.581268Z"
+      "evaluated_at": "2026-05-25T19:20:45.713265Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -73875,7 +73875,7 @@
       "dedupe_key": "39a74eec2f535e6a4ab0",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -73891,7 +73891,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:50.846569Z"
+      "evaluated_at": "2026-05-25T19:20:50.769707Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -74186,7 +74186,7 @@
       "dedupe_key": "1ca8c03b77fc81a0d330",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -74207,7 +74207,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:18:45.515092Z"
+      "evaluated_at": "2026-05-25T19:20:44.437195Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -74437,7 +74437,7 @@
       "dedupe_key": "42abae46d0e9a50ab547",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -74456,7 +74456,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:18:43.412875Z"
+      "evaluated_at": "2026-05-25T19:20:41.898322Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -74747,7 +74747,7 @@
       "dedupe_key": "686a3d61d52cad7d49ed",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -74766,7 +74766,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:18:44.458671Z"
+      "evaluated_at": "2026-05-25T19:20:43.179768Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -75032,7 +75032,7 @@
       "dedupe_key": "35a42bc0fc84486b1a8d",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -75051,7 +75051,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:18:41.287928Z"
+      "evaluated_at": "2026-05-25T19:20:39.385643Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -75375,7 +75375,7 @@
       "dedupe_key": "0efa086495a9103f2c3d",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -75393,7 +75393,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:48.702705Z"
+      "evaluated_at": "2026-05-25T19:20:48.205605Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -75759,7 +75759,7 @@
       "dedupe_key": "347ca8db6f6d8c03e1f6",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -75775,7 +75775,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:47.652230Z"
+      "evaluated_at": "2026-05-25T19:20:46.962295Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -76057,7 +76057,7 @@
       "dedupe_key": "455deffc5acaaeefc1be",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -76076,7 +76076,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:18:42.361150Z"
+      "evaluated_at": "2026-05-25T19:20:40.627999Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -76311,7 +76311,7 @@
       "dedupe_key": "9b6ab43635fc6b00081b",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -76330,7 +76330,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:18:40.257758Z"
+      "evaluated_at": "2026-05-25T19:20:38.154776Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -76567,7 +76567,7 @@
       "dedupe_key": "d06cc9cb10fb76256db7",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -76585,7 +76585,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:31:21.829164Z"
+      "evaluated_at": "2026-05-25T19:26:38.265796Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -76841,7 +76841,7 @@
       "dedupe_key": "64a062b60975bf68c9bc",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -76859,7 +76859,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:31:22.879150Z"
+      "evaluated_at": "2026-05-25T19:26:44.312764Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -77116,7 +77116,7 @@
       "dedupe_key": "91441fc90220e98576d7",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -77135,7 +77135,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:31:16.506603Z"
+      "evaluated_at": "2026-05-25T19:26:26.225777Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -77424,7 +77424,7 @@
       "dedupe_key": "c273f6f41da6a499e35c",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -77443,7 +77443,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:31:26.023614Z"
+      "evaluated_at": "2026-05-25T19:26:58.102274Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -77798,7 +77798,7 @@
       "dedupe_key": "3dc7cbe842d9363853b8",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -77816,7 +77816,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:31:17.576169Z"
+      "evaluated_at": "2026-05-25T19:26:27.909186Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -78234,7 +78234,7 @@
       "dedupe_key": "a23cc9c89efa676c9245",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -78250,7 +78250,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:35:17.345323Z"
+      "evaluated_at": "2026-05-25T19:29:21.232195Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -78542,7 +78542,7 @@
       "dedupe_key": "caa017fee84ce5e73e63",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -78561,7 +78561,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:35:25.955482Z"
+      "evaluated_at": "2026-05-25T19:29:31.557674Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -78806,7 +78806,7 @@
       "dedupe_key": "c769466f90ab0a6f0f1d",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -78827,7 +78827,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:35:29.181182Z"
+      "evaluated_at": "2026-05-25T19:29:35.466742Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -79348,7 +79348,7 @@
       "dedupe_key": "c0f40e9948b624706912",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -79364,7 +79364,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:35:28.101580Z"
+      "evaluated_at": "2026-05-25T19:29:34.160520Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -79708,7 +79708,7 @@
       "dedupe_key": "c53ad9c2e7ca7d36bbeb",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -79726,7 +79726,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:35:27.026056Z"
+      "evaluated_at": "2026-05-25T19:29:32.867011Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -80183,7 +80183,7 @@
       "dedupe_key": "95db128ac8541481b53e",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -80199,7 +80199,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:35:20.585272Z"
+      "evaluated_at": "2026-05-25T19:29:25.120018Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -80285,7 +80285,7 @@
           "published_at": null,
           "deadline": "2026-03-31T23:59:00+08:00",
           "lifecycle": "expired",
-          "urgency_days": -55
+          "urgency_days": -56
         },
         "materials": [],
         "location": {
@@ -80644,7 +80644,7 @@
       "dedupe_key": "0f5de39bd7c774a2fb99",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -80663,7 +80663,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:35:21.655064Z"
+      "evaluated_at": "2026-05-25T19:29:26.400839Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -80959,7 +80959,7 @@
       "dedupe_key": "73924076d1e30e5d0353",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -80977,7 +80977,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:35:18.393383Z"
+      "evaluated_at": "2026-05-25T19:29:22.520556Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -81322,7 +81322,7 @@
       "dedupe_key": "6e04cdf66be7a1f9dfef",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -81341,7 +81341,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:17:55.724785Z"
+      "evaluated_at": "2026-05-25T19:20:13.706682Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -81661,7 +81661,7 @@
       "dedupe_key": "a981b156c070c044370f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -81680,7 +81680,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:18:02.141841Z"
+      "evaluated_at": "2026-05-25T19:20:21.340216Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -82026,7 +82026,7 @@
       "dedupe_key": "e3016d94f1e78456f7d1",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -82042,7 +82042,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:17:54.683923Z"
+      "evaluated_at": "2026-05-25T19:20:12.445398Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -82391,7 +82391,7 @@
       "dedupe_key": "1444e17d98ad4883f7bb",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -82407,7 +82407,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:03.188010Z"
+      "evaluated_at": "2026-05-25T19:20:22.615131Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -82704,7 +82704,7 @@
       "dedupe_key": "821b70ee469307dffb88",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -82723,7 +82723,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:17:57.886980Z"
+      "evaluated_at": "2026-05-25T19:20:16.225393Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -83069,7 +83069,7 @@
       "dedupe_key": "755b264e487327dfa551",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -83085,7 +83085,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:17:56.818606Z"
+      "evaluated_at": "2026-05-25T19:20:14.978953Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -83434,7 +83434,7 @@
       "dedupe_key": "5cef8aadbe3add7fca34",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -83450,7 +83450,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:17:58.950862Z"
+      "evaluated_at": "2026-05-25T19:20:17.489584Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -83760,7 +83760,7 @@
       "dedupe_key": "4056ba0e890321a5ae9a",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -83779,7 +83779,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:18:00.002390Z"
+      "evaluated_at": "2026-05-25T19:20:18.772390Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -84133,7 +84133,7 @@
       "dedupe_key": "7c881271bc702dbd9138",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -84149,7 +84149,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:18:01.073090Z"
+      "evaluated_at": "2026-05-25T19:20:20.080143Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -84446,7 +84446,7 @@
       "dedupe_key": "187600fc1ab1409ddd5c",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -84465,7 +84465,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:18:05.345730Z"
+      "evaluated_at": "2026-05-25T19:20:25.126984Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -84815,7 +84815,7 @@
       "dedupe_key": "e93112efc5afc3c74c9a",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -84833,7 +84833,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:17:53.611018Z"
+      "evaluated_at": "2026-05-25T19:20:11.144883Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -85120,7 +85120,7 @@
       "dedupe_key": "f616b77794e8cdb34993",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -85139,7 +85139,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:33:49.076027Z"
+      "evaluated_at": "2026-05-25T19:28:22.182553Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -85482,7 +85482,7 @@
       "dedupe_key": "e8e817df88f7c23ab0bc",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -85498,7 +85498,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:33:55.570267Z"
+      "evaluated_at": "2026-05-25T19:28:28.634195Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -85854,7 +85854,7 @@
       "dedupe_key": "b8858a0d424de6e8ad85",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -85873,7 +85873,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:33:43.233899Z"
+      "evaluated_at": "2026-05-25T19:28:14.256325Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -86197,7 +86197,7 @@
       "dedupe_key": "2d47a5e28a2a67a7dfe6",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -86213,7 +86213,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:33:54.369036Z"
+      "evaluated_at": "2026-05-25T19:28:26.917703Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -86650,7 +86650,7 @@
       "dedupe_key": "12a7a900a58ea0acca98",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -86666,7 +86666,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:33:45.900893Z"
+      "evaluated_at": "2026-05-25T19:28:18.031203Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -87022,7 +87022,7 @@
       "dedupe_key": "eafb34e6e484d6632826",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -87040,7 +87040,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:33:52.587201Z"
+      "evaluated_at": "2026-05-25T19:28:25.346429Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -87288,7 +87288,7 @@
       "dedupe_key": "4cff5ded6b6ec9ffeacd",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -87307,7 +87307,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:33:44.308568Z"
+      "evaluated_at": "2026-05-25T19:28:15.826719Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -87550,7 +87550,7 @@
       "dedupe_key": "670992ca5530ab514739",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -87568,7 +87568,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:33:50.858669Z"
+      "evaluated_at": "2026-05-25T19:28:23.735540Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -87898,7 +87898,7 @@
       "dedupe_key": "9aba24a745a9fab605af",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -87916,7 +87916,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:27:59.873227Z"
+      "evaluated_at": "2026-05-25T19:24:35.660369Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -88286,7 +88286,7 @@
       "dedupe_key": "f0fa57f03fcbe6e9e2e2",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -88302,7 +88302,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:27:55.605759Z"
+      "evaluated_at": "2026-05-25T19:24:30.492776Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -88675,7 +88675,7 @@
       "dedupe_key": "775d7f61d45b9fe96812",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -88693,7 +88693,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:28:00.938197Z"
+      "evaluated_at": "2026-05-25T19:24:36.926298Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -89060,7 +89060,7 @@
       "dedupe_key": "1855e50d8864e88433a2",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -89076,7 +89076,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:28:07.282628Z"
+      "evaluated_at": "2026-05-25T19:24:44.613578Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -89441,7 +89441,7 @@
       "dedupe_key": "34325ea1dcea9bffde64",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -89457,7 +89457,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:28:06.211764Z"
+      "evaluated_at": "2026-05-25T19:24:43.351575Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -89826,7 +89826,7 @@
       "dedupe_key": "ab863b6283ae3b94bb7b",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -89842,7 +89842,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:29.331588Z"
+      "evaluated_at": "2026-05-25T19:22:23.969456Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -90246,7 +90246,7 @@
       "dedupe_key": "b81c06170c298b1c2e94",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -90262,7 +90262,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:37.790798Z"
+      "evaluated_at": "2026-05-25T19:22:34.072039Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -90669,7 +90669,7 @@
       "dedupe_key": "590b408e8230a5b89498",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -90685,7 +90685,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:35.686100Z"
+      "evaluated_at": "2026-05-25T19:22:31.538459Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -91071,7 +91071,7 @@
       "dedupe_key": "c94eab1dadbe5eadda81",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -91089,7 +91089,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:34.641587Z"
+      "evaluated_at": "2026-05-25T19:22:30.265356Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -91474,7 +91474,7 @@
       "dedupe_key": "cec308b38e6e29d60acf",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -91490,7 +91490,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:31.460134Z"
+      "evaluated_at": "2026-05-25T19:22:26.520293Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -91874,7 +91874,7 @@
       "dedupe_key": "59ac50152416a891f50e",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -91890,7 +91890,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:32.518125Z"
+      "evaluated_at": "2026-05-25T19:22:27.755927Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -92188,7 +92188,7 @@
       "dedupe_key": "b62ef744ff6019eb9209",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -92206,7 +92206,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:23:38.835640Z"
+      "evaluated_at": "2026-05-25T19:22:35.318573Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -92543,7 +92543,7 @@
       "dedupe_key": "858741d6020d6478ffe9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -92559,7 +92559,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:40.949995Z"
+      "evaluated_at": "2026-05-25T19:22:37.838474Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -92965,7 +92965,7 @@
       "dedupe_key": "cc79ef2b88623e03ec06",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -92981,7 +92981,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:33.560607Z"
+      "evaluated_at": "2026-05-25T19:22:29.017735Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -93365,7 +93365,7 @@
       "dedupe_key": "42a70d33cd6290fcca4c",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -93381,7 +93381,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:23:39.904862Z"
+      "evaluated_at": "2026-05-25T19:22:36.590009Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -93847,7 +93847,7 @@
       "dedupe_key": "702ceb788f9c3a60acab",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -93865,7 +93865,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:15:26.039269Z"
+      "evaluated_at": "2026-05-25T19:18:43.906382Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -94454,7 +94454,7 @@
       "dedupe_key": "bdc1cb660556f8ad33c5",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -94470,7 +94470,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:25:38.106266Z"
+      "evaluated_at": "2026-05-25T19:23:39.984326Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -94991,7 +94991,7 @@
       "dedupe_key": "7deb28082a5df6bbb2a4",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -95007,7 +95007,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:25:45.518451Z"
+      "evaluated_at": "2026-05-25T19:23:48.912136Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -95491,7 +95491,7 @@
       "dedupe_key": "0f45486fcaa943363f67",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -95507,7 +95507,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:25:40.213690Z"
+      "evaluated_at": "2026-05-25T19:23:42.518675Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -96001,7 +96001,7 @@
       "dedupe_key": "21bb3091cc4530192533",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -96019,7 +96019,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:25:46.574637Z"
+      "evaluated_at": "2026-05-25T19:23:50.221452Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -96461,7 +96461,7 @@
       "dedupe_key": "4b703174f39b3bda2fbb",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -96477,7 +96477,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:25:42.313143Z"
+      "evaluated_at": "2026-05-25T19:23:45.101892Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -96860,7 +96860,7 @@
       "dedupe_key": "f968c485227cd704e139",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -96876,7 +96876,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:25:39.143510Z"
+      "evaluated_at": "2026-05-25T19:23:41.234786Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -97253,7 +97253,7 @@
       "dedupe_key": "5e01d70d08dcf466bcc0",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -97273,7 +97273,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:25:37.010212Z"
+      "evaluated_at": "2026-05-25T19:23:38.725827Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -97590,7 +97590,7 @@
       "dedupe_key": "bd72b53e1f59944446b9",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -97606,7 +97606,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:29:21.127396Z"
+      "evaluated_at": "2026-05-25T19:25:20.317248Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -97894,7 +97894,7 @@
       "dedupe_key": "733cd99426d0f6429ebd",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -97913,7 +97913,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:29:20.632119Z"
+      "evaluated_at": "2026-05-25T19:25:19.713017Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -98239,7 +98239,7 @@
       "dedupe_key": "ed77803451010fa002ed",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -98255,7 +98255,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:29:11.716249Z"
+      "evaluated_at": "2026-05-25T19:25:08.909967Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -98609,7 +98609,7 @@
       "dedupe_key": "9e258b2a18e12ac96966",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -98625,7 +98625,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:29:14.877586Z"
+      "evaluated_at": "2026-05-25T19:25:12.746574Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -98899,7 +98899,7 @@
       "dedupe_key": "050e7cab9a8272bdfa38",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -98921,7 +98921,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:29:18.002271Z"
+      "evaluated_at": "2026-05-25T19:25:16.554775Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -99259,7 +99259,7 @@
       "dedupe_key": "3df7232c3d7d1c50d601",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -99275,7 +99275,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:29:12.808453Z"
+      "evaluated_at": "2026-05-25T19:25:10.170470Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -99633,7 +99633,7 @@
       "dedupe_key": "5607131606ebffb061f3",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -99649,7 +99649,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:29:18.514461Z"
+      "evaluated_at": "2026-05-25T19:25:17.179324Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -100121,7 +100121,7 @@
       "dedupe_key": "121d563974a807c1a63a",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -100137,7 +100137,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:29:24.224842Z"
+      "evaluated_at": "2026-05-25T19:25:24.125741Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -100711,7 +100711,7 @@
       "dedupe_key": "7262b4c4684ec36f1a61",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -100727,7 +100727,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:29:23.192871Z"
+      "evaluated_at": "2026-05-25T19:25:22.879331Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -101187,7 +101187,7 @@
       "dedupe_key": "89c562052be6b8268b83",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -101203,7 +101203,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:29:15.902648Z"
+      "evaluated_at": "2026-05-25T19:25:14.014879Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -101671,7 +101671,7 @@
       "dedupe_key": "c25dd1eec35588d18a95",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -101687,7 +101687,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:29:22.166595Z"
+      "evaluated_at": "2026-05-25T19:25:21.588213Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -102261,7 +102261,7 @@
       "dedupe_key": "87b828fa80804358853f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -102279,7 +102279,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:29:19.590702Z"
+      "evaluated_at": "2026-05-25T19:25:18.442624Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -102954,7 +102954,7 @@
       "dedupe_key": "5421dbf84017cf8c9246",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -102972,7 +102972,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:39.739792Z"
+      "evaluated_at": "2026-05-25T19:21:56.404510Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -103107,8 +103107,8 @@
         "project"
       ],
       "route_intents": [
-        "schedule",
-        "submit"
+        "submit",
+        "schedule"
       ],
       "eligible_query_types": [
         "task_search",
@@ -103501,7 +103501,7 @@
       "dedupe_key": "da0cc690e0f06845cd05",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -103517,7 +103517,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:41.823004Z"
+      "evaluated_at": "2026-05-25T19:21:58.909306Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -104023,7 +104023,7 @@
       "dedupe_key": "a2993eff0a96bcb64833",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -104039,7 +104039,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:47.071043Z"
+      "evaluated_at": "2026-05-25T19:22:05.231006Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -104581,7 +104581,7 @@
       "dedupe_key": "4128f93d88ba5e2436cd",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -104597,7 +104597,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:43.917365Z"
+      "evaluated_at": "2026-05-25T19:22:01.474850Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -105113,7 +105113,7 @@
       "dedupe_key": "52e8d49bf6ca9a0bdbd3",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -105129,7 +105129,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:40.766577Z"
+      "evaluated_at": "2026-05-25T19:21:57.639863Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -105681,7 +105681,7 @@
       "dedupe_key": "b4f0ca00d362ed51f946",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -105699,7 +105699,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:35.546125Z"
+      "evaluated_at": "2026-05-25T19:21:51.322638Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -105834,8 +105834,8 @@
         "project"
       ],
       "route_intents": [
-        "schedule",
-        "submit"
+        "submit",
+        "schedule"
       ],
       "eligible_query_types": [
         "task_search",
@@ -106228,7 +106228,7 @@
       "dedupe_key": "c39630f93e3a2fec3a6f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -106244,7 +106244,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:37.631935Z"
+      "evaluated_at": "2026-05-25T19:21:53.859959Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -106754,7 +106754,7 @@
       "dedupe_key": "5ebd940d256dc38b6bf6",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -106770,7 +106770,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:46.021090Z"
+      "evaluated_at": "2026-05-25T19:22:03.998218Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -107258,7 +107258,7 @@
       "dedupe_key": "c2a06883462f9e5c8a39",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -107274,7 +107274,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:36.602125Z"
+      "evaluated_at": "2026-05-25T19:21:52.614819Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -107814,7 +107814,7 @@
       "dedupe_key": "4e1e4e02b5c15d1b5216",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -107832,7 +107832,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:20:44.966244Z"
+      "evaluated_at": "2026-05-25T19:22:02.741254Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -107967,8 +107967,8 @@
         "project"
       ],
       "route_intents": [
-        "schedule",
-        "submit"
+        "submit",
+        "schedule"
       ],
       "eligible_query_types": [
         "task_search",
@@ -109167,7 +109167,7 @@
       "dedupe_key": "9f2e7d3f3818f1e4fa4c",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -109183,7 +109183,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:31:46.963288Z"
+      "evaluated_at": "2026-05-25T19:27:16.594414Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -109740,7 +109740,7 @@
       "dedupe_key": "4df914a7b0a4c96ad2db",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -109756,7 +109756,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:31:43.438566Z"
+      "evaluated_at": "2026-05-25T19:27:12.820812Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -110104,7 +110104,7 @@
       "dedupe_key": "70bcd56f23f179f24b34",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -110120,7 +110120,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:31:48.357640Z"
+      "evaluated_at": "2026-05-25T19:27:18.609629Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -110894,7 +110894,7 @@
       "dedupe_key": "63f7d9b2e2345132396a",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -110910,7 +110910,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:31:51.187783Z"
+      "evaluated_at": "2026-05-25T19:27:23.109998Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -111264,7 +111264,7 @@
       "dedupe_key": "f33a5c4ff17b9c60f1dd",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -111280,7 +111280,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:31:49.798755Z"
+      "evaluated_at": "2026-05-25T19:27:21.320195Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -111639,7 +111639,7 @@
       "dedupe_key": "c1c2006c578284f31506",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -111657,7 +111657,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:34:28.503596Z"
+      "evaluated_at": "2026-05-25T19:28:42.667719Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -111945,7 +111945,7 @@
       "dedupe_key": "ffc6b71872aec6f1586f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -111964,7 +111964,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:24:36.322248Z"
+      "evaluated_at": "2026-05-25T19:22:59.090788Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -112131,7 +112131,7 @@
     ]
   },
   {
-    "id": "bwc-cbb08c7a70070ba2eb12",
+    "id": "bwc-bb3e32ad2e558f546ad0",
     "kind": "notice",
     "source_id": "bwc",
     "channel_id": "bwc_security",
@@ -112146,7 +112146,7 @@
     "intent": "read",
     "lifecycle": "unknown",
     "evidence": [
-      "开展篮球友谊赛、环湖健步走、羽毛球友谊赛等文体活动"
+      "机关党委保卫处支部组织开展系列文体活动"
     ],
     "confidence": 0.9,
     "sub_category": null,
@@ -112165,29 +112165,26 @@
       "教职工"
     ],
     "published_at": null,
-    "content": "为丰富支部文化生活、强健职工身心体魄， 2026年4月 期间 ，机关党委保卫处支部组织全体党员及职工，开展篮球友谊赛、环湖健步走、羽毛球友谊赛等文体活动。全体人员积极参与、热情互动，在运动中舒缓压力、增进情谊，进一步凝聚了团队向心力，为做好校园安保工作打下良好基础。 （撰稿：王雨薇 编辑：李含菁 审核：谢秉宸）",
-    "summary": "机关党委保卫处支部组织党员和职工开展篮球友谊赛、环湖健步走、羽毛球友谊赛等文体活动。",
+    "content": "机关党委保卫处支部组织开展系列文体活动",
+    "summary": "机关党委保卫处支部组织开展了系列文体活动，属于内部活动通知，与学生事务无关。",
     "attachments": [],
     "tags": [
       "公告",
       "文体活动",
-      "支部活动"
+      "保卫处"
     ],
-    "hash": "cbb08c7a70070ba2eb12",
-    "cache_key": "d22d7f3eb328d0084560",
+    "hash": "bb3e32ad2e558f546ad0",
+    "cache_key": "8121d42c085d9dc64150",
     "llm_schema_version": "hytask-taskframe-v2.2",
     "llm": {
-      "audience": [
-        "本科生",
-        "研究生"
-      ],
+      "audience": [],
       "category": "公告",
       "domain": "news",
       "intent": "read",
       "sub_category": null,
       "tags": [
         "文体活动",
-        "支部活动"
+        "保卫处"
       ],
       "deadline": null,
       "deadline_missing_reason": "not_applicable",
@@ -112199,16 +112196,9 @@
       "materials_missing_reason": "not_applicable",
       "location": null,
       "location_missing_reason": "not_applicable",
-      "student_summary": "机关党委保卫处支部组织党员和职工开展篮球友谊赛、环湖健步走、羽毛球友谊赛等文体活动。",
-      "semantic_queries": [
-        "文体活动",
-        "支部活动"
-      ],
-      "query_phrases": [
-        "篮球友谊赛",
-        "环湖健步走",
-        "羽毛球友谊赛"
-      ],
+      "student_summary": "机关党委保卫处支部组织开展了系列文体活动，属于内部活动通知，与学生事务无关。",
+      "semantic_queries": [],
+      "query_phrases": [],
       "sensitive": false,
       "sensitive_types": [],
       "attachment_roles": [],
@@ -112226,19 +112216,17 @@
           "机关党委保卫处支部组织开展系列文体活动"
         ],
         "intent": [
-          "开展篮球友谊赛、环湖健步走、羽毛球友谊赛等文体活动"
+          "机关党委保卫处支部组织开展系列文体活动"
         ],
         "deadline": [],
         "action": [],
         "materials": [],
         "location": [],
-        "audience": [
-          "组织全体党员及职工"
-        ]
+        "audience": []
       },
       "risk_flags": [],
       "evidence": [
-        "开展篮球友谊赛、环湖健步走、羽毛球友谊赛等文体活动"
+        "机关党委保卫处支部组织开展系列文体活动"
       ],
       "confidence": 0.9,
       "review_required": false,
@@ -112290,19 +112278,19 @@
       "task_frames": "empty_not_applicable"
     },
     "canonical": {
-      "doc_id": "bwc-cbb08c7a70070ba2eb12",
+      "doc_id": "bwc-bb3e32ad2e558f546ad0",
       "source_id": "bwc",
       "channel_id": "bwc_security",
       "title": "机关党委保卫处支部组织开展系列文体活动",
       "canonical_url": "https://bwc.njupt.edu.cn/2026/0511/c510a301611/page.htm",
       "published_at": null,
-      "clean_text": "为丰富支部文化生活、强健职工身心体魄， 2026年4月 期间 ，机关党委保卫处支部组织全体党员及职工，开展篮球友谊赛、环湖健步走、羽毛球友谊赛等文体活动。全体人员积极参与、热情互动，在运动中舒缓压力、增进情谊，进一步凝聚了团队向心力，为做好校园安保工作打下良好基础。 （撰稿：王雨薇 编辑：李含菁 审核：谢秉宸）",
+      "clean_text": "机关党委保卫处支部组织开展系列文体活动",
       "attachments": [],
-      "content_hash": "da7541bf46b07b93a26d",
-      "dedupe_key": "ea1c5fd3a1512171367a",
+      "content_hash": "23fd2236909583f0bc94",
+      "dedupe_key": "61a0d12128dfdb481639",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -112318,7 +112306,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:24:35.261986Z"
+      "evaluated_at": "2026-05-25T19:22:57.793413Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -112356,9 +112344,9 @@
     },
     "llm_failure": null,
     "crawler": {
-      "selector_strategy": "global_anchor_fallback+channel_content_selector",
+      "selector_strategy": "global_anchor_fallback",
       "warnings": [
-        "bwc_security: attachment selector 'a[href]' found no attachments"
+        "bwc_security: detail fetch/extraction failed for https://bwc.njupt.edu.cn/2026/0511/c510a301611/page.htm: 502 Server Error: Bad Gateway for url: https://bwc.njupt.edu.cn/2026/0511/c510a301611/page.htm"
       ],
       "allow_insecure_tls": false
     },
@@ -112377,7 +112365,7 @@
       "strong_terms": [
         "公告",
         "文体活动",
-        "支部活动"
+        "保卫处"
       ],
       "weak_terms": [],
       "exact_terms": [
@@ -112391,7 +112379,7 @@
     },
     "notice_card": {
       "title": "机关党委保卫处支部组织开展系列文体活动",
-      "summary": "机关党委保卫处支部组织党员和职工开展篮球友谊赛、环湖健步走、羽毛球友谊赛等文体活动。",
+      "summary": "机关党委保卫处支部组织开展了系列文体活动，属于内部活动通知，与学生事务无关。",
       "source": {
         "source_id": "bwc",
         "channel_id": "bwc_security",
@@ -112425,7 +112413,7 @@
         "risk_flags": []
       },
       "evidence": [
-        "开展篮球友谊赛、环湖健步走、羽毛球友谊赛等文体活动"
+        "机关党委保卫处支部组织开展系列文体活动"
       ]
     },
     "synonyms": [],
@@ -112437,7 +112425,7 @@
       },
       {
         "type": "summary",
-        "term": "机关党委保卫处支部组织党员和职工开展篮球友谊赛、环湖健步走、羽毛球友谊赛等文体活动。",
+        "term": "机关党委保卫处支部组织开展了系列文体活动，属于内部活动通知，与学生事务无关。",
         "source": "evidence"
       },
       {
@@ -112502,12 +112490,12 @@
       },
       {
         "type": "tag",
-        "term": "支部活动",
+        "term": "保卫处",
         "source": "semantic"
       },
       {
         "type": "evidence",
-        "term": "开展篮球友谊赛、环湖健步走、羽毛球友谊赛等文体活动",
+        "term": "机关党委保卫处支部组织开展系列文体活动",
         "source": "evidence"
       }
     ]
@@ -112589,7 +112577,7 @@
       "dedupe_key": "732e23dda0995550c6d3",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -112608,7 +112596,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:24:29.977224Z"
+      "evaluated_at": "2026-05-25T19:22:51.456483Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -112853,7 +112841,7 @@
       "dedupe_key": "26a2508278c7d32b81f4",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -112871,7 +112859,7 @@
       "allow_llm": false,
       "allow_full_text_display": true,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:24:44.010540Z"
+      "evaluated_at": "2026-05-25T19:23:08.303712Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -113210,7 +113198,7 @@
       "dedupe_key": "39918efd7b91adaab7eb",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -113228,7 +113216,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:22.025298Z"
+      "evaluated_at": "2026-05-25T19:30:01.074136Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -113620,7 +113608,7 @@
       "dedupe_key": "57aec244f6e5a7a88b04",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -113636,7 +113624,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:19.892558Z"
+      "evaluated_at": "2026-05-25T19:29:58.490025Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -114005,7 +113993,7 @@
       "dedupe_key": "9047be164dd2c755b97e",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -114023,7 +114011,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:23.087660Z"
+      "evaluated_at": "2026-05-25T19:30:02.319990Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -114421,7 +114409,7 @@
       "dedupe_key": "db2cb40c454cd25c257f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -114439,7 +114427,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:12.469079Z"
+      "evaluated_at": "2026-05-25T19:29:49.519094Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -114720,7 +114708,7 @@
       "dedupe_key": "ee60a913479ef3537eca",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -114740,7 +114728,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:36:09.290247Z"
+      "evaluated_at": "2026-05-25T19:29:45.686268Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -115066,7 +115054,7 @@
       "dedupe_key": "36d4790be0be1122b27f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -115082,7 +115070,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:10.342032Z"
+      "evaluated_at": "2026-05-25T19:29:46.960319Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -115462,7 +115450,7 @@
       "dedupe_key": "4f0f6116f4203e521cc7",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -115480,7 +115468,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:36:15.641440Z"
+      "evaluated_at": "2026-05-25T19:29:53.357514Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -115933,7 +115921,7 @@
       "dedupe_key": "c0c7520de9502f913abd",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -115951,7 +115939,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:32:33.428384Z"
+      "evaluated_at": "2026-05-25T19:27:55.843954Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -116079,8 +116067,8 @@
         "archive"
       ],
       "route_intents": [
-        "schedule",
-        "submit"
+        "submit",
+        "schedule"
       ],
       "eligible_query_types": [
         "task_search",
@@ -116507,7 +116495,7 @@
       "dedupe_key": "814fcc8e2a527213739a",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -116523,7 +116511,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:32:34.510048Z"
+      "evaluated_at": "2026-05-25T19:27:57.132734Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -116609,7 +116597,7 @@
           "published_at": null,
           "deadline": "2025-07-06T23:59:00+08:00",
           "lifecycle": "expired",
-          "urgency_days": -323
+          "urgency_days": -324
         },
         "materials": [],
         "location": {
@@ -116655,8 +116643,8 @@
         "archive"
       ],
       "route_intents": [
-        "schedule",
-        "submit"
+        "submit",
+        "schedule"
       ],
       "eligible_query_types": [
         "task_search",
@@ -117017,7 +117005,7 @@
       "dedupe_key": "c3ac1c0a3aa5ec5ef970",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -117033,7 +117021,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:32:37.642267Z"
+      "evaluated_at": "2026-05-25T19:28:00.898422Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -117397,7 +117385,7 @@
       "dedupe_key": "97d06160321e6a2dc55f",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -117415,7 +117403,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:32:27.050352Z"
+      "evaluated_at": "2026-05-25T19:27:48.159008Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -117745,7 +117733,7 @@
       "dedupe_key": "fc595a56c637ec838fd1",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -117766,7 +117754,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:32:31.327183Z"
+      "evaluated_at": "2026-05-25T19:27:53.284009Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -118111,7 +118099,7 @@
       "dedupe_key": "c74f775e667f3cc21873",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -118127,7 +118115,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:32:29.203963Z"
+      "evaluated_at": "2026-05-25T19:27:50.718980Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -118512,7 +118500,7 @@
       "dedupe_key": "2183446cdc8fa29313b4",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -118528,7 +118516,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:32:30.267605Z"
+      "evaluated_at": "2026-05-25T19:27:51.980122Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -118826,7 +118814,7 @@
       "dedupe_key": "39ce435d8d517b7260dd",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -118847,7 +118835,7 @@
       "allow_llm": false,
       "allow_full_text_display": false,
       "review_required": true,
-      "evaluated_at": "2026-05-25T15:32:36.625494Z"
+      "evaluated_at": "2026-05-25T19:27:59.670077Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -119255,7 +119243,7 @@
       "dedupe_key": "6bcd15cfc40dec4127af",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -119271,7 +119259,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:32:32.386040Z"
+      "evaluated_at": "2026-05-25T19:27:54.566078Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -119357,7 +119345,7 @@
           "published_at": null,
           "deadline": "2026-01-23T23:59:00+08:00",
           "lifecycle": "expired",
-          "urgency_days": -122
+          "urgency_days": -123
         },
         "materials": [],
         "location": {
@@ -119403,8 +119391,8 @@
         "archive"
       ],
       "route_intents": [
-        "schedule",
-        "submit"
+        "submit",
+        "schedule"
       ],
       "eligible_query_types": [
         "task_search",
@@ -119828,7 +119816,7 @@
       "dedupe_key": "b9c88b79b6fded51fc4e",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -119844,7 +119832,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:32:35.582758Z"
+      "evaluated_at": "2026-05-25T19:27:58.409279Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
@@ -119930,7 +119918,7 @@
           "published_at": null,
           "deadline": "2025-01-14T23:59:00+08:00",
           "lifecycle": "expired",
-          "urgency_days": -496
+          "urgency_days": -497
         },
         "materials": [],
         "location": {
@@ -119976,8 +119964,8 @@
         "archive"
       ],
       "route_intents": [
-        "schedule",
-        "submit"
+        "submit",
+        "schedule"
       ],
       "eligible_query_types": [
         "task_search",
@@ -120342,7 +120330,7 @@
       "dedupe_key": "38e10ab941cb55fd0a75",
       "language": "zh",
       "status": "ok",
-      "fetched_at": "2026-05-25T23:14:51.685780+08:00",
+      "fetched_at": "2026-05-26T03:18:02.417972+08:00",
       "http_status": 200
     },
     "rule_guard": {
@@ -120360,7 +120348,7 @@
       "allow_llm": true,
       "allow_full_text_display": true,
       "review_required": false,
-      "evaluated_at": "2026-05-25T15:32:25.975560Z"
+      "evaluated_at": "2026-05-25T19:27:46.880379Z"
     },
     "semantic_pipeline_version": "semantic-router-v2",
     "llm_prompt_version": "v2",
