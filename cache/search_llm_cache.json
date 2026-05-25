@@ -1,6 +1,6 @@
 {
   "schema_version": "hytask-taskframe-v2.1",
-  "updated_at": "2026-05-25T07:53:02.665392+08:00",
+  "updated_at": "2026-05-25T17:52:59.328814+08:00",
   "entries": {
     "2c1479f4bf8b94d14d0f": {
       "schema_version": "llm-v5",
@@ -127465,6 +127465,530 @@
             "开源给各位校友使用，小白也能看懂"
           ],
           "confidence": 0.86,
+          "review_required": false
+        }
+      }
+    },
+    "b016a0d2007d6c561ed6": {
+      "schema_version": "hytask-taskframe-v2.1",
+      "provider": "deepseek",
+      "model": "deepseek-v4-flash",
+      "source_id": "youth",
+      "url": "https://youth.njupt.edu.cn/2026/0525/c7515a302622/page.htm",
+      "normalized_url": "https://youth.njupt.edu.cn/2026/0525/c7515a302622/page.htm",
+      "title": "关于印发《南京邮电大学基层团组织建设“提质增效”工程实施方案...",
+      "content_hash": "8e9d3fd41a752bb51bb8",
+      "attachment_hash": "cf1cbb66a638b4860a51",
+      "updated_at": "2026-05-25T17:52:59.328814+08:00",
+      "result": {
+        "raw": {
+          "is_student_facing": true,
+          "student_relevance": 0.7,
+          "audience": [
+            "本科生",
+            "研究生"
+          ],
+          "category": "公告",
+          "domain": "news",
+          "intent": "read",
+          "sub_category": null,
+          "tags": [
+            "团组织建设",
+            "提质增效"
+          ],
+          "importance_score": 0.6,
+          "deadline": null,
+          "deadline_missing_reason": "no_explicit_deadline",
+          "action_required": false,
+          "action_missing_reason": "read_only_notice",
+          "action_type": null,
+          "action_summary": null,
+          "required_materials": [],
+          "materials_missing_reason": "not_applicable",
+          "location": null,
+          "location_missing_reason": "not_applicable",
+          "student_summary": "学校发布了基层团组织建设“提质增效”工程实施方案的通知，属于政策文件，学生无需主动操作。",
+          "semantic_queries": [
+            "团组织建设方案"
+          ],
+          "query_phrases": [
+            "基层团组织",
+            "提质增效"
+          ],
+          "sensitive": false,
+          "sensitive_types": [],
+          "attachment_roles": [],
+          "task_frames": [],
+          "field_confidence": {
+            "domain": 0.9,
+            "intent": 0.9,
+            "deadline": 0.0,
+            "action": 0.8,
+            "materials": 0.0,
+            "location": 0.0
+          },
+          "field_evidence": {
+            "domain": [
+              "关于印发《南京邮电大学基层团组织建设“提质增效”工程实施方案》的通知"
+            ],
+            "intent": [
+              "关于印发《南京邮电大学基层团组织建设“提质增效”工程实施方案》的通知"
+            ],
+            "deadline": [],
+            "action": [],
+            "materials": [],
+            "location": [],
+            "audience": []
+          },
+          "risk_flags": [],
+          "evidence": [
+            "关于印发《南京邮电大学基层团组织建设“提质增效”工程实施方案》的通知"
+          ],
+          "confidence": 0.7,
+          "review_required": false
+        },
+        "raw_field_presence": {
+          "is_student_facing": true,
+          "student_relevance": true,
+          "audience": true,
+          "category": true,
+          "domain": true,
+          "intent": true,
+          "sub_category": true,
+          "tags": true,
+          "importance_score": true,
+          "deadline": true,
+          "deadline_missing_reason": true,
+          "action_required": true,
+          "action_missing_reason": true,
+          "action_type": true,
+          "action_summary": true,
+          "required_materials": true,
+          "materials_missing_reason": true,
+          "location": true,
+          "location_missing_reason": true,
+          "student_summary": true,
+          "semantic_queries": true,
+          "query_phrases": true,
+          "sensitive": true,
+          "sensitive_types": true,
+          "attachment_roles": true,
+          "task_frames": true,
+          "field_confidence": true,
+          "field_evidence": true,
+          "risk_flags": true,
+          "evidence": true,
+          "confidence": true,
+          "review_required": true
+        },
+        "validated": {
+          "is_student_facing": true,
+          "student_relevance": 0.7,
+          "audience": [
+            "本科生",
+            "研究生"
+          ],
+          "category": "公告",
+          "domain": "news",
+          "intent": "read",
+          "sub_category": null,
+          "tags": [
+            "团组织建设",
+            "提质增效"
+          ],
+          "importance_score": 0.6,
+          "deadline": null,
+          "deadline_missing_reason": "no_explicit_deadline",
+          "action_required": false,
+          "action_missing_reason": "read_only_notice",
+          "action_type": null,
+          "action_summary": null,
+          "required_materials": [],
+          "materials_missing_reason": "not_applicable",
+          "location": null,
+          "location_missing_reason": "not_applicable",
+          "student_summary": "学校发布了基层团组织建设“提质增效”工程实施方案的通知，属于政策文件，学生无需主动操作。",
+          "semantic_queries": [
+            "团组织建设方案"
+          ],
+          "query_phrases": [
+            "基层团组织",
+            "提质增效"
+          ],
+          "sensitive": false,
+          "sensitive_types": [],
+          "attachment_roles": [],
+          "task_frames": [],
+          "field_confidence": {
+            "domain": 0.9,
+            "intent": 0.9,
+            "deadline": 0.0,
+            "action": 0.8,
+            "materials": 0.0,
+            "location": 0.0
+          },
+          "field_evidence": {
+            "domain": [
+              "关于印发《南京邮电大学基层团组织建设“提质增效”工程实施方案》的通知"
+            ],
+            "intent": [
+              "关于印发《南京邮电大学基层团组织建设“提质增效”工程实施方案》的通知"
+            ],
+            "deadline": [],
+            "action": [],
+            "materials": [],
+            "location": [],
+            "audience": []
+          },
+          "risk_flags": [],
+          "evidence": [
+            "关于印发《南京邮电大学基层团组织建设“提质增效”工程实施方案》的通知"
+          ],
+          "confidence": 0.7,
+          "review_required": false
+        }
+      }
+    },
+    "fd11b3313a1a8d944a6a": {
+      "schema_version": "hytask-taskframe-v2.1",
+      "provider": "deepseek",
+      "model": "deepseek-v4-flash",
+      "source_id": "youth",
+      "url": "https://youth.njupt.edu.cn/2026/0525/c7515a302600/page.htm",
+      "normalized_url": "https://youth.njupt.edu.cn/2026/0525/c7515a302600/page.htm",
+      "title": "关于表彰南京邮电大学2026年优秀劳动教育实践项目的决定",
+      "content_hash": "2c590c4546313ad14867",
+      "attachment_hash": "cf1cbb66a638b4860a51",
+      "updated_at": "2026-05-25T17:52:59.328814+08:00",
+      "result": {
+        "raw": {
+          "is_student_facing": true,
+          "student_relevance": 0.7,
+          "audience": [
+            "本科生",
+            "研究生"
+          ],
+          "category": "公告",
+          "domain": "news",
+          "intent": "read",
+          "sub_category": null,
+          "tags": [
+            "劳动教育",
+            "表彰"
+          ],
+          "importance_score": 0.6,
+          "deadline": null,
+          "deadline_missing_reason": "no_explicit_deadline",
+          "action_required": false,
+          "action_missing_reason": "read_only_notice",
+          "action_type": null,
+          "action_summary": null,
+          "required_materials": [],
+          "materials_missing_reason": "not_applicable",
+          "location": null,
+          "location_missing_reason": "not_applicable",
+          "student_summary": "学校表彰了2026年优秀劳动教育实践项目，属于结果公示，学生无需主动操作。",
+          "semantic_queries": [
+            "劳动教育实践表彰"
+          ],
+          "query_phrases": [
+            "优秀劳动教育实践项目"
+          ],
+          "sensitive": false,
+          "sensitive_types": [],
+          "attachment_roles": [],
+          "task_frames": [],
+          "field_confidence": {
+            "domain": 0.9,
+            "intent": 0.9,
+            "deadline": 0.0,
+            "action": 0.8,
+            "materials": 0.0,
+            "location": 0.0
+          },
+          "field_evidence": {
+            "domain": [
+              "关于表彰南京邮电大学2026年优秀劳动教育实践项目的决定"
+            ],
+            "intent": [
+              "关于表彰南京邮电大学2026年优秀劳动教育实践项目的决定"
+            ],
+            "deadline": [],
+            "action": [],
+            "materials": [],
+            "location": [],
+            "audience": []
+          },
+          "risk_flags": [],
+          "evidence": [
+            "关于表彰南京邮电大学2026年优秀劳动教育实践项目的决定"
+          ],
+          "confidence": 0.7,
+          "review_required": false
+        },
+        "raw_field_presence": {
+          "is_student_facing": true,
+          "student_relevance": true,
+          "audience": true,
+          "category": true,
+          "domain": true,
+          "intent": true,
+          "sub_category": true,
+          "tags": true,
+          "importance_score": true,
+          "deadline": true,
+          "deadline_missing_reason": true,
+          "action_required": true,
+          "action_missing_reason": true,
+          "action_type": true,
+          "action_summary": true,
+          "required_materials": true,
+          "materials_missing_reason": true,
+          "location": true,
+          "location_missing_reason": true,
+          "student_summary": true,
+          "semantic_queries": true,
+          "query_phrases": true,
+          "sensitive": true,
+          "sensitive_types": true,
+          "attachment_roles": true,
+          "task_frames": true,
+          "field_confidence": true,
+          "field_evidence": true,
+          "risk_flags": true,
+          "evidence": true,
+          "confidence": true,
+          "review_required": true
+        },
+        "validated": {
+          "is_student_facing": true,
+          "student_relevance": 0.7,
+          "audience": [
+            "本科生",
+            "研究生"
+          ],
+          "category": "公告",
+          "domain": "news",
+          "intent": "read",
+          "sub_category": null,
+          "tags": [
+            "劳动教育",
+            "表彰"
+          ],
+          "importance_score": 0.6,
+          "deadline": null,
+          "deadline_missing_reason": "no_explicit_deadline",
+          "action_required": false,
+          "action_missing_reason": "read_only_notice",
+          "action_type": null,
+          "action_summary": null,
+          "required_materials": [],
+          "materials_missing_reason": "not_applicable",
+          "location": null,
+          "location_missing_reason": "not_applicable",
+          "student_summary": "学校表彰了2026年优秀劳动教育实践项目，属于结果公示，学生无需主动操作。",
+          "semantic_queries": [
+            "劳动教育实践表彰"
+          ],
+          "query_phrases": [
+            "优秀劳动教育实践项目"
+          ],
+          "sensitive": false,
+          "sensitive_types": [],
+          "attachment_roles": [],
+          "task_frames": [],
+          "field_confidence": {
+            "domain": 0.9,
+            "intent": 0.9,
+            "deadline": 0.0,
+            "action": 0.8,
+            "materials": 0.0,
+            "location": 0.0
+          },
+          "field_evidence": {
+            "domain": [
+              "关于表彰南京邮电大学2026年优秀劳动教育实践项目的决定"
+            ],
+            "intent": [
+              "关于表彰南京邮电大学2026年优秀劳动教育实践项目的决定"
+            ],
+            "deadline": [],
+            "action": [],
+            "materials": [],
+            "location": [],
+            "audience": []
+          },
+          "risk_flags": [],
+          "evidence": [
+            "关于表彰南京邮电大学2026年优秀劳动教育实践项目的决定"
+          ],
+          "confidence": 0.7,
+          "review_required": false
+        }
+      }
+    },
+    "18bc8d1ee8f0af6e915a": {
+      "schema_version": "hytask-taskframe-v2.1",
+      "provider": "deepseek",
+      "model": "deepseek-v4-flash",
+      "source_id": "news",
+      "url": "https://news.njupt.edu.cn/2026/0515/c7822a301976/page.htm",
+      "normalized_url": "https://news.njupt.edu.cn/2026/0515/c7822a301976/page.htm",
+      "title": "南邮与中国信息通信研究院签署合作框架协议",
+      "content_hash": "f5ed69949ce1698310ef",
+      "attachment_hash": "cf1cbb66a638b4860a51",
+      "updated_at": "2026-05-25T17:52:59.328814+08:00",
+      "result": {
+        "raw": {
+          "is_student_facing": false,
+          "student_relevance": 0.1,
+          "audience": [],
+          "category": "公告",
+          "domain": "news",
+          "intent": "read",
+          "sub_category": null,
+          "tags": [
+            "合作",
+            "框架协议",
+            "中国信通院"
+          ],
+          "importance_score": 0.3,
+          "deadline": null,
+          "deadline_missing_reason": "not_applicable",
+          "action_required": false,
+          "action_missing_reason": "no_student_action",
+          "action_type": null,
+          "action_summary": null,
+          "required_materials": [],
+          "materials_missing_reason": "not_applicable",
+          "location": null,
+          "location_missing_reason": "not_applicable",
+          "student_summary": "南京邮电大学与中国信息通信研究院签署合作框架协议，涉及产学研合作，但未提及学生可参与的具体事项。",
+          "semantic_queries": [],
+          "query_phrases": [],
+          "sensitive": false,
+          "sensitive_types": [],
+          "attachment_roles": [],
+          "task_frames": [],
+          "field_confidence": {
+            "domain": 0.9,
+            "intent": 0.9,
+            "deadline": 0.0,
+            "action": 0.0,
+            "materials": 0.0,
+            "location": 0.0
+          },
+          "field_evidence": {
+            "domain": [
+              "校园新闻"
+            ],
+            "intent": [
+              "阅读新闻"
+            ],
+            "deadline": [],
+            "action": [],
+            "materials": [],
+            "location": [],
+            "audience": []
+          },
+          "risk_flags": [],
+          "evidence": [
+            "5月15日上午，南京邮电大学党委书记郭宇锋率队赴中国信息通信研究院调研交流并签署合作框架协议。"
+          ],
+          "confidence": 0.9,
+          "review_required": false
+        },
+        "raw_field_presence": {
+          "is_student_facing": true,
+          "student_relevance": true,
+          "audience": true,
+          "category": true,
+          "domain": true,
+          "intent": true,
+          "sub_category": true,
+          "tags": true,
+          "importance_score": true,
+          "deadline": true,
+          "deadline_missing_reason": true,
+          "action_required": true,
+          "action_missing_reason": true,
+          "action_type": true,
+          "action_summary": true,
+          "required_materials": true,
+          "materials_missing_reason": true,
+          "location": true,
+          "location_missing_reason": true,
+          "student_summary": true,
+          "semantic_queries": true,
+          "query_phrases": true,
+          "sensitive": true,
+          "sensitive_types": true,
+          "attachment_roles": true,
+          "task_frames": true,
+          "field_confidence": true,
+          "field_evidence": true,
+          "risk_flags": true,
+          "evidence": true,
+          "confidence": true,
+          "review_required": true
+        },
+        "validated": {
+          "is_student_facing": false,
+          "student_relevance": 0.1,
+          "audience": [],
+          "category": "公告",
+          "domain": "news",
+          "intent": "read",
+          "sub_category": null,
+          "tags": [
+            "合作",
+            "框架协议",
+            "中国信通院"
+          ],
+          "importance_score": 0.3,
+          "deadline": null,
+          "deadline_missing_reason": "not_applicable",
+          "action_required": false,
+          "action_missing_reason": "no_student_action",
+          "action_type": null,
+          "action_summary": null,
+          "required_materials": [],
+          "materials_missing_reason": "not_applicable",
+          "location": null,
+          "location_missing_reason": "not_applicable",
+          "student_summary": "南京邮电大学与中国信息通信研究院签署合作框架协议，涉及产学研合作，但未提及学生可参与的具体事项。",
+          "semantic_queries": [],
+          "query_phrases": [],
+          "sensitive": false,
+          "sensitive_types": [],
+          "attachment_roles": [],
+          "task_frames": [],
+          "field_confidence": {
+            "domain": 0.9,
+            "intent": 0.9,
+            "deadline": 0.0,
+            "action": 0.0,
+            "materials": 0.0,
+            "location": 0.0
+          },
+          "field_evidence": {
+            "domain": [
+              "校园新闻"
+            ],
+            "intent": [
+              "阅读新闻"
+            ],
+            "deadline": [],
+            "action": [],
+            "materials": [],
+            "location": [],
+            "audience": []
+          },
+          "risk_flags": [],
+          "evidence": [
+            "5月15日上午，南京邮电大学党委书记郭宇锋率队赴中国信息通信研究院调研交流并签署合作框架协议。"
+          ],
+          "confidence": 0.9,
           "review_required": false
         }
       }
