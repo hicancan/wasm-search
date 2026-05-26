@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-05-26T23:53:14.211488+00:00",
+  "generated_at": "2026-05-26T23:57:52.815254+00:00",
   "first_screen_files": [
     {
       "name": "doc_meta_light",
-      "path": "index/sitegraph/jwc/artifacts/doc_meta_light.b92da315e12db10a.json",
+      "path": "index/sitegraph/jwc/artifacts/doc_meta_light.d744bc13ed7ef261.json",
       "bytes": 2663639
     },
     {
       "name": "light_inverted_index",
-      "path": "index/sitegraph/jwc/artifacts/light_inverted_index.f2ccdb623edefe65.json",
+      "path": "index/sitegraph/jwc/artifacts/light_inverted_index.f5770019f470ac38.json",
       "bytes": 8920371
     },
     {
