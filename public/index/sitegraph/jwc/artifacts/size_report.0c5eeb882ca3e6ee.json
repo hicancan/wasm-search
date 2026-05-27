@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-05-27T13:39:52.713242+00:00",
+  "generated_at": "2026-05-27T13:46:50.580920+00:00",
   "first_screen_files": [
     {
       "name": "doc_meta_light",
-      "path": "index/sitegraph/jwc/artifacts/doc_meta_light.3ccbc6ccb9a7b7f9.json",
+      "path": "index/sitegraph/jwc/artifacts/doc_meta_light.f6cf699d022c8053.json",
       "bytes": 2663639
     },
     {
       "name": "light_inverted_index",
-      "path": "index/sitegraph/jwc/artifacts/light_inverted_index.1287010b2fbe8e91.json",
+      "path": "index/sitegraph/jwc/artifacts/light_inverted_index.69d1798e22bdd3c5.json",
       "bytes": 8920380
     },
     {
@@ -34,7 +34,7 @@
     "quick_ms": 0,
     "body_ms": 0,
     "hydrate_ms": 0,
-    "verify_scan_ms": 1673.111
+    "verify_scan_ms": 1758.883
   },
   "exhaustive_scan": {
     "shard_count": 481,
@@ -42,6 +42,6 @@
     "avg_shard_bytes": 67412.28,
     "estimated_full_scan_bytes": 32425307,
     "representative_query": "校历",
-    "representative_query_full_scan_time_ms": 1673.111
+    "representative_query_full_scan_time_ms": 1758.883
   }
 }
